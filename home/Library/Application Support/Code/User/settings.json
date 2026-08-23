@@ -1,0 +1,84 @@
+{
+  // === セキュリティ・信頼設定 ===
+  "security.workspace.trust.untrustedFiles": "open",
+  "editor.inlineSuggest.enabled": true,
+  "editor.largeFileOptimizations": false,
+  "editor.stickyScroll.enabled": true,
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+
+  // === ファイル設定 ===
+  "files.autoGuessEncoding": true,
+
+  // === ワークベンチ設定 ===
+  "workbench.editorAssociations": {
+    "*.ipynb": "jupyter-notebook"
+  },
+  "workbench.productIconTheme": "bongocat",
+  "workbench.startupEditor": "none",
+  "workbench.tree.enableStickyScroll": true,
+
+  // === ターミナル設定 ===
+  "terminal.integrated.stickyScroll.enabled": true,
+
+  // === 言語固有設定 ===
+  "[plaintext]": {
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": "off",
+      "other": "off"
+    }
+  },
+  "[python]": {
+    "editor.formatOnType": true,
+    "diffEditor.ignoreTrimWhitespace": true
+  },
+
+  // === Python設定 ===
+  "python.analysis.autoFormatStrings": true,
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.completeFunctionParens": true,
+  "python.analysis.generateWithTypeAnnotation": true,
+  "python.analysis.typeCheckingMode": "standard",
+  "python.analysis.typeEvaluation.analyzeUnannotatedFunctions": false,
+  "python.analysis.typeEvaluation.strictListInference": true,
+  "python.linting.enabled": true,
+  "python.terminal.activateEnvironment": true,
+  "python.testing.pytestEnabled": true,
+
+  // === Notebook設定 ===
+  "notebook.cellToolbarLocation": {
+    "default": "right",
+    "jupyter-notebook": "left"
+  },
+  "notebook.lineNumbers": "on",
+  "notebook.stickyScroll.enabled": true,
+
+  // === Git設定 ===
+  "git.autofetch": true,
+
+  // === GitLens設定 ===
+  "gitlens.advanced.messages": {
+    "suppressGitMissingWarning": true
+  },
+  "gitlens.ai.experimental.provider": "openai",
+  "gitlens.ai.experimental.openai.model": "gpt-4-1106-preview",
+  "gitlens.graph.layout": "editor",
+
+  // === GitHub設定 ===
+  "github.copilot.editor.enableAutoCompletions": true,
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": true,
+    "markdown": false,
+    "scminput": false
+  },
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "githubPullRequests.pullBranch": "never",
+
+  // === 外部ツール設定 ===
+  "grunt.autoDetect": "on",
+  "redhat.telemetry.enabled": true,
+  "ruff.importStrategy": "fromEnvironment",
+  "tabnine.experimentalAutoImports": true,
+  "chat.viewSessions.orientation": "stacked"
+}
