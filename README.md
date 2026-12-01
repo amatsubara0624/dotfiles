@@ -26,7 +26,11 @@ macOSの個人設定を、再現可能かつ秘密情報を含めずに管理す
 
 ## セットアップ
 
+macOSとGitが必要です。パッケージを導入する場合はHomebrewも用意してください。`install.sh` がリンクするファイルは、上の「管理対象」とスクリプトの `mappings` で確認できます。
+
 ```zsh
+git clone https://github.com/amatsubara0624/dotfiles.git
+cd dotfiles
 ./install.sh
 brew bundle --file ./Brewfile
 ./scripts/install-extensions.sh
@@ -50,3 +54,7 @@ GitHubトークン以外の秘密を入れないでください。ラッパー�
 ```zsh
 ./scripts/check.sh
 ```
+
+## ライセンス
+
+このリポジトリの独自の設定、スクリプト、文章は [MIT License](LICENSE) で提供します。Homebrewで導入するツールやエディタ拡張には、各配布元の利用条件が適用されます。
